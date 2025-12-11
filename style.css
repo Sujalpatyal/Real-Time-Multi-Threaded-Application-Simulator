@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background: #05060A;
+    font-family: "Segoe UI", sans-serif;
+    color: #e8e9eb;
+}
+
+.title {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 32px;
+    color: #38bdf8;
+    text-shadow: 0 0 15px #0ea5e9;
+}
+
+.subtitle {
+    color: #94A3B8;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 22px;
+    text-shadow: 0 0 10px #1e293b;
+}
+
+.card {
+    width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(17, 25, 40, 0.45);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.05);
+}
+
+/* ★ NEW: The entire top row (inputs + 3 buttons) stays in one horizontal line */
+.control-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap;   /* Prevents wrapping to next line */
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 16px;
+    color: #a5b4fc;
+    margin-bottom: 5px;
+}
+
+input, select {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 8px 12px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    outline: none;
+}
+
+#logs {
+    height: 150px;
+    overflow-y: auto;
+    color: #f1f5f9;
+    font-family: Consolas;
+    padding-right: 10px;
+}
+
+.btn {
+    padding: 10px 16px;
+    border: none;
+    margin-top: 18px;  /* so it aligns vertically with inputs */
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 10px;
+    color: #0f172a;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.blue {
+    background: #38bdf8;
+    box-shadow: 0 0 15px #0284c7;
+}
+
+.green {
+    background: #4ade80;
+    box-shadow: 0 0 15px #16a34a;
+}
+
+.orange {
+    background: #fb923c;
+    box-shadow: 0 0 15px #f97316;
+}

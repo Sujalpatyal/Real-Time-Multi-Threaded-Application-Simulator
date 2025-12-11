@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Multi-Threaded Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">Real-Time Multi-Threaded Application Simulator</h1>
+
+    <div class="card">
+        <div class="control-row">
+
+            <div class="field">
+                <label>Thread Model:</label>
+                <select id="model">
+                    <option>Many-to-One</option>
+                    <option>One-to-One</option>
+                    <option>Many-to-Many</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Threads:</label>
+                <input type="number" id="threadCount" value="5" min="1" max="50">
+            </div>
+
+            <button class="btn blue" onclick="runModel()">Run Thread Model</button>
+            <button class="btn green" onclick="runSemaphore()">Semaphore Demo</button>
+            <button class="btn orange" onclick="runMonitor()">Monitor Demo</button>
+        </div>
+    </div>
+
+    <h2 class="subtitle">Logs</h2>
+    <div class="card"><div id="logs"></div></div>
+
+    <h2 class="subtitle">Thread Visualization</h2>
+    <div class="card"><canvas id="vizCanvas" width="900" height="300"></canvas></div>
+
+<script src="script.js"></script>
+</body>
+</html>
